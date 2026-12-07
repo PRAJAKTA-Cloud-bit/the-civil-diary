@@ -3046,3 +3046,34 @@ a.contact-info-card:hover,
         font-size: 35px;
     }
 }
+
+.site-footer {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 26px 16px;
+  margin-top: 60px;
+  text-align: center;
+  background: #fff8ed;
+  border-top: 1px solid #eadcc9;
+}
+
+.site-footer p {
+  margin: 0 0 8px;
+  color: #76685b;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.site-footer a {
+  color: #a65d2e;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.site-footer a:hover {
+  color: #d9823b;
+  text-decoration: underline;
+}
